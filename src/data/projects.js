@@ -68,7 +68,7 @@ const projects = [
       'A modern, fully responsive website for Arvik Essence, showcasing its creative exhibition designs, custom fabrication, and event solutions.',
     tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP', 'Custom Field', 'MySql'],
     image: '',
-    liveUrl: 'arvikessence.com',
+    liveUrl: 'https://arvikessence.com/',
     codeUrl: '',
   },
 ]
