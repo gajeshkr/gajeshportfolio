@@ -53,6 +53,24 @@ const projects = [
     liveUrl: 'https://kholaconstructions.in/',
     codeUrl: '',
   },
+  {
+    title: 'London Community Awards',
+    description:
+      'A professionally designed and fully responsive website for London Community Awards, showcasing its services, initiatives, and past projects with a modern layout and seamless mobile experience.',
+    tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP', 'Custom Field', 'MySql', 'Admin Panel'],
+    image: '',
+    liveUrl: 'https://communityawards.london/',
+    codeUrl: '',
+  },
+  {
+    title: 'Arvik Essence',
+    description:
+      'A modern, fully responsive website for Arvik Essence, showcasing its creative exhibition designs, custom fabrication, and event solutions.',
+    tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP', 'Custom Field', 'MySql'],
+    image: '',
+    liveUrl: 'arvikessence.com',
+    codeUrl: '',
+  },
 ]
 
 export default projects

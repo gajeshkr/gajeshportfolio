@@ -81,7 +81,9 @@ export default function Hero() {
           <div className="hero-visual-ring rv2" />
           <div className="hero-visual-ring rv3" />
           <div className="hero-visual-center">
-            <span className="hero-visual-icon">👨‍💻</span>
+            <span className="hero-visual-icon">
+  <img src="profile.png" alt="Developer" />
+</span>
           </div>
         </div>
 
