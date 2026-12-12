@@ -66,8 +66,8 @@ export default function About() {
   }, [])
 
   const years      = useCountUp(4,   1200, inView)
-  const clients    = useCountUp(100, 1800, inView)
-  const projects   = useCountUp(200, 2000, inView)
+  const clients    = useCountUp(50, 1800, inView)
+  const projects   = useCountUp(100, 2000, inView)
   const techSkills = useCountUp(15,  1400, inView)
 
   return (
